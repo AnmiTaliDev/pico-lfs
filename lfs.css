@@ -1,0 +1,1177 @@
+:root {
+  --pico-font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  --pico-font-family-monospace: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --pico-font-family: var(--pico-font-family-sans-serif);
+  --pico-line-height: 1.6;
+  --pico-font-size: 100%;
+  --pico-font-weight: 400;
+  --pico-font-size-root: 16px;
+  --pico-border-radius: 0.375rem;
+  --pico-border-width: 1px;
+  --pico-outline-width: 3px;
+  --pico-transition: 0.15s ease-in-out;
+  --pico-spacing: 1rem;
+  --pico-block-spacing-vertical: 1.5rem;
+  --pico-block-spacing-horizontal: 1.5rem;
+  --pico-background-color: #ffffff;
+  --pico-color: #373c44;
+  --pico-heading-color: #1b2832;
+  --pico-muted-color: #646b79;
+  --pico-muted-border-color: #e2e8f0;
+  --pico-card-background-color: #f8fafc;
+  --pico-card-border-color: #e2e8f0;
+  --pico-primary: #0172ad;
+  --pico-primary-background: #0172ad;
+  --pico-primary-border: #0172ad;
+  --pico-primary-hover: #015887;
+  --pico-primary-hover-background: #02659a;
+  --pico-primary-hover-border: #02659a;
+  --pico-primary-focus: rgba(2, 154, 232, 0.5);
+  --pico-primary-inverse: #ffffff;
+  --pico-secondary: #5d6b89;
+  --pico-secondary-background: #525f7a;
+  --pico-secondary-border: #cbd5e1;
+  --pico-secondary-hover: #48536b;
+  --pico-secondary-hover-background: #48536b;
+  --pico-secondary-hover-border: #48536b;
+  --pico-secondary-focus: rgba(93, 107, 137, 0.25);
+  --pico-secondary-inverse: #ffffff;
+  --pico-code-background-color: #f1f5f9;
+  --pico-code-color: #0f172a;
+  --pico-code-border-color: #cbd5e1;
+  --pico-nav-bg: rgba(255, 255, 255, 0.92);
+  --pico-admon-note-bg: #eff6ff;
+  --pico-admon-note-border: #0284c7;
+  --pico-admon-note-text: #0369a1;
+  --pico-admon-tip-bg: #f0fdf4;
+  --pico-admon-tip-border: #16a34a;
+  --pico-admon-tip-text: #15803d;
+  --pico-admon-important-bg: #fefce8;
+  --pico-admon-important-border: #ca8a04;
+  --pico-admon-important-text: #a16207;
+  --pico-admon-warning-bg: #fff7ed;
+  --pico-admon-warning-border: #ea580c;
+  --pico-admon-warning-text: #c2410c;
+  --pico-admon-caution-bg: #fef2f2;
+  --pico-admon-caution-border: #dc2626;
+  --pico-admon-caution-text: #b91c1c;
+  --pico-screen-bg: #0f172a;
+  --pico-screen-color: #f8fafc;
+  --pico-feature-ssp: #dc2626;
+  --pico-feature-aslr: #2563eb;
+  --pico-feature-pax: #4f46e5;
+  --pico-feature-hardened-tmp: #db2777;
+  --pico-feature-warnings: #0d9488;
+  --pico-feature-misc: #d97706;
+  --pico-feature-blowfish: #ca8a04;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --pico-background-color: #0b1120;
+    --pico-color: #cbd5e1;
+    --pico-heading-color: #f8fafc;
+    --pico-muted-color: #94a3b8;
+    --pico-muted-border-color: #1e293b;
+    --pico-card-background-color: #131d31;
+    --pico-card-border-color: #1e293b;
+    --pico-primary: #019ae8;
+    --pico-primary-background: #0172ad;
+    --pico-primary-border: #0172ad;
+    --pico-primary-hover: #79c0ff;
+    --pico-primary-hover-background: #017fc0;
+    --pico-primary-hover-border: #017fc0;
+    --pico-primary-focus: rgba(1, 154, 232, 0.375);
+    --pico-primary-inverse: #ffffff;
+    --pico-secondary: #969eaf;
+    --pico-secondary-background: #525f7a;
+    --pico-secondary-border: #334155;
+    --pico-secondary-hover: #b3b9c5;
+    --pico-secondary-hover-background: #5d6b89;
+    --pico-secondary-hover-border: #5d6b89;
+    --pico-secondary-focus: rgba(150, 158, 175, 0.25);
+    --pico-secondary-inverse: #ffffff;
+    --pico-code-background-color: #1e293b;
+    --pico-code-color: #e2e8f0;
+    --pico-code-border-color: #334155;
+    --pico-nav-bg: rgba(11, 17, 32, 0.92);
+    --pico-admon-note-bg: rgba(59, 130, 246, 0.12);
+    --pico-admon-note-border: #38bdf8;
+    --pico-admon-note-text: #7dd3fc;
+    --pico-admon-tip-bg: rgba(34, 197, 94, 0.12);
+    --pico-admon-tip-border: #4ade80;
+    --pico-admon-tip-text: #86efac;
+    --pico-admon-important-bg: rgba(234, 179, 8, 0.12);
+    --pico-admon-important-border: #facc15;
+    --pico-admon-important-text: #fde047;
+    --pico-admon-warning-bg: rgba(249, 115, 22, 0.12);
+    --pico-admon-warning-border: #fb923c;
+    --pico-admon-warning-text: #fdba74;
+    --pico-admon-caution-bg: rgba(239, 68, 68, 0.12);
+    --pico-admon-caution-border: #f87171;
+    --pico-admon-caution-text: #fca5a5;
+    --pico-screen-bg: #020617;
+    --pico-screen-color: #f8fafc;
+    --pico-feature-ssp: #f87171;
+    --pico-feature-aslr: #60a5fa;
+    --pico-feature-pax: #a5b4fc;
+    --pico-feature-hardened-tmp: #f472b6;
+    --pico-feature-warnings: #2dd4bf;
+    --pico-feature-misc: #fbbf24;
+    --pico-feature-blowfish: #fde047;
+  }
+}
+
+[data-theme="dark"] {
+  --pico-background-color: #0b1120;
+  --pico-color: #cbd5e1;
+  --pico-heading-color: #f8fafc;
+  --pico-muted-color: #94a3b8;
+  --pico-muted-border-color: #1e293b;
+  --pico-card-background-color: #131d31;
+  --pico-card-border-color: #1e293b;
+  --pico-primary: #019ae8;
+  --pico-primary-background: #0172ad;
+  --pico-primary-border: #0172ad;
+  --pico-primary-hover: #79c0ff;
+  --pico-primary-hover-background: #017fc0;
+  --pico-primary-hover-border: #017fc0;
+  --pico-primary-focus: rgba(1, 154, 232, 0.375);
+  --pico-primary-inverse: #ffffff;
+  --pico-secondary: #969eaf;
+  --pico-secondary-background: #525f7a;
+  --pico-secondary-border: #334155;
+  --pico-secondary-hover: #b3b9c5;
+  --pico-secondary-hover-background: #5d6b89;
+  --pico-secondary-hover-border: #5d6b89;
+  --pico-secondary-focus: rgba(150, 158, 175, 0.25);
+  --pico-secondary-inverse: #ffffff;
+  --pico-code-background-color: #1e293b;
+  --pico-code-color: #e2e8f0;
+  --pico-code-border-color: #334155;
+  --pico-nav-bg: rgba(11, 17, 32, 0.92);
+  --pico-admon-note-bg: rgba(59, 130, 246, 0.12);
+  --pico-admon-note-border: #38bdf8;
+  --pico-admon-note-text: #7dd3fc;
+  --pico-admon-tip-bg: rgba(34, 197, 94, 0.12);
+  --pico-admon-tip-border: #4ade80;
+  --pico-admon-tip-text: #86efac;
+  --pico-admon-important-bg: rgba(234, 179, 8, 0.12);
+  --pico-admon-important-border: #facc15;
+  --pico-admon-important-text: #fde047;
+  --pico-admon-warning-bg: rgba(249, 115, 22, 0.12);
+  --pico-admon-warning-border: #fb923c;
+  --pico-admon-warning-text: #fdba74;
+  --pico-admon-caution-bg: rgba(239, 68, 68, 0.12);
+  --pico-admon-caution-border: #f87171;
+  --pico-admon-caution-text: #fca5a5;
+  --pico-screen-bg: #020617;
+  --pico-screen-color: #f8fafc;
+  --pico-feature-ssp: #f87171;
+  --pico-feature-aslr: #60a5fa;
+  --pico-feature-pax: #a5b4fc;
+  --pico-feature-hardened-tmp: #f472b6;
+  --pico-feature-warnings: #2dd4bf;
+  --pico-feature-misc: #fbbf24;
+  --pico-feature-blowfish: #fde047;
+}
+
+[data-theme="light"] {
+  --pico-background-color: #ffffff;
+  --pico-color: #373c44;
+  --pico-heading-color: #1b2832;
+  --pico-muted-color: #646b79;
+  --pico-muted-border-color: #e2e8f0;
+  --pico-card-background-color: #f8fafc;
+  --pico-card-border-color: #e2e8f0;
+  --pico-primary: #0172ad;
+  --pico-primary-background: #0172ad;
+  --pico-primary-border: #0172ad;
+  --pico-primary-hover: #015887;
+  --pico-primary-hover-background: #02659a;
+  --pico-primary-hover-border: #02659a;
+  --pico-primary-focus: rgba(2, 154, 232, 0.5);
+  --pico-primary-inverse: #ffffff;
+  --pico-secondary: #5d6b89;
+  --pico-secondary-background: #525f7a;
+  --pico-secondary-border: #cbd5e1;
+  --pico-secondary-hover: #48536b;
+  --pico-secondary-hover-background: #48536b;
+  --pico-secondary-hover-border: #48536b;
+  --pico-secondary-focus: rgba(93, 107, 137, 0.25);
+  --pico-secondary-inverse: #ffffff;
+  --pico-code-background-color: #f1f5f9;
+  --pico-code-color: #0f172a;
+  --pico-code-border-color: #cbd5e1;
+  --pico-nav-bg: rgba(255, 255, 255, 0.92);
+  --pico-admon-note-bg: #eff6ff;
+  --pico-admon-note-border: #0284c7;
+  --pico-admon-note-text: #0369a1;
+  --pico-admon-tip-bg: #f0fdf4;
+  --pico-admon-tip-border: #16a34a;
+  --pico-admon-tip-text: #15803d;
+  --pico-admon-important-bg: #fefce8;
+  --pico-admon-important-border: #ca8a04;
+  --pico-admon-important-text: #a16207;
+  --pico-admon-warning-bg: #fff7ed;
+  --pico-admon-warning-border: #ea580c;
+  --pico-admon-warning-text: #c2410c;
+  --pico-admon-caution-bg: #fef2f2;
+  --pico-admon-caution-border: #dc2626;
+  --pico-admon-caution-text: #b91c1c;
+  --pico-screen-bg: #0f172a;
+  --pico-screen-color: #f8fafc;
+  --pico-feature-ssp: #dc2626;
+  --pico-feature-aslr: #2563eb;
+  --pico-feature-pax: #4f46e5;
+  --pico-feature-hardened-tmp: #db2777;
+  --pico-feature-warnings: #0d9488;
+  --pico-feature-misc: #d97706;
+  --pico-feature-blowfish: #ca8a04;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--pico-font-size-root);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--pico-font-family);
+  font-size: var(--pico-font-size);
+  font-weight: var(--pico-font-weight);
+  line-height: var(--pico-line-height);
+  color: var(--pico-color);
+  background-color: var(--pico-background-color);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body.lfs > :not(div.navheader):not(div.navfooter) {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--pico-spacing);
+  padding-left: var(--pico-spacing);
+}
+
+@media (min-width: 576px) {
+  body.lfs > :not(div.navheader):not(div.navfooter) {
+    max-width: 510px;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  body.lfs > :not(div.navheader):not(div.navfooter) {
+    max-width: 700px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body.lfs > :not(div.navheader):not(div.navfooter) {
+    max-width: 950px;
+  }
+}
+
+@media (min-width: 1280px) {
+  body.lfs > :not(div.navheader):not(div.navfooter) {
+    max-width: 1150px;
+  }
+}
+
+body.lfs > div.wrap,
+body.lfs > div.part,
+body.lfs > div.chapter,
+body.lfs > div.sect1,
+body.lfs > div.appendix,
+body.lfs > div.preface,
+body.lfs > div.book,
+body.lfs > div.glossary,
+body.lfs > div.index {
+  flex: 1 0 auto;
+  padding-top: 0.5rem;
+  padding-bottom: 2.5rem;
+}
+
+a {
+  color: var(--pico-primary);
+  text-decoration: none;
+  transition: color var(--pico-transition);
+}
+
+a:hover, a:focus {
+  color: var(--pico-primary-hover);
+  text-decoration: underline;
+}
+
+a.ulink {
+  font-weight: 500;
+}
+
+button,
+[type=submit],
+[type=reset],
+[type=button],
+[role=button] {
+  display: inline-block;
+  padding: calc(var(--pico-spacing) * 0.5) var(--pico-spacing);
+  border: var(--pico-border-width) solid var(--pico-primary-border);
+  border-radius: var(--pico-border-radius);
+  outline: none;
+  background-color: var(--pico-primary-background);
+  color: var(--pico-primary-inverse);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: var(--pico-line-height);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--pico-transition), border-color var(--pico-transition), color var(--pico-transition), box-shadow var(--pico-transition);
+}
+
+button:hover,
+button:active,
+button:focus,
+[type=submit]:hover,
+[type=button]:hover,
+[role=button]:hover {
+  background-color: var(--pico-primary-hover-background);
+  border-color: var(--pico-primary-hover-border);
+  color: var(--pico-primary-inverse);
+  text-decoration: none;
+}
+
+button:focus,
+[type=submit]:focus,
+[type=button]:focus,
+[role=button]:focus {
+  box-shadow: 0 0 0 var(--pico-outline-width) var(--pico-primary-focus);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--pico-heading-color);
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+body.lfs > h1,
+h1.sect1,
+h1.preface,
+h1.part,
+h1.chapter,
+h1.appendix,
+.glossary h1,
+.index h1,
+.wrap h1 {
+  font-size: 2rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--pico-muted-border-color);
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+h4 {
+  font-size: 1.1rem;
+}
+
+h5, h6 {
+  font-size: 1rem;
+}
+
+b, strong, .strong {
+  color: var(--pico-heading-color);
+  font-weight: 700;
+}
+
+p, blockquote {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+blockquote {
+  border-left: 4px solid var(--pico-primary);
+  padding-left: var(--pico-spacing);
+  margin-left: 0;
+  margin-right: 0;
+  color: var(--pico-muted-color);
+}
+
+.book .titlepage {
+  text-align: center;
+  margin-bottom: var(--pico-block-spacing-vertical);
+  padding: calc(var(--pico-spacing) * 2) 0;
+}
+
+.book .titlepage h1.title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.book .titlepage h2.subtitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--pico-muted-color);
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.authorgroup {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin: 1.75rem auto 1rem auto;
+  max-width: 800px;
+}
+
+.authorgroup .author {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: inline-flex;
+}
+
+.authorgroup .author h3.author {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--pico-muted-color);
+  margin: 0;
+}
+
+.authorgroup .firstname {
+  color: var(--pico-muted-color);
+}
+
+.authorgroup .surname {
+  font-weight: 600;
+  color: var(--pico-heading-color);
+}
+
+p.copyright {
+  font-size: 0.85rem;
+  color: var(--pico-muted-color);
+  margin-top: 1.25rem;
+  margin-bottom: 0;
+}
+
+.book hr {
+  border: 0;
+  height: 1px;
+  background-color: var(--pico-muted-border-color);
+  margin: 2rem 0;
+}
+
+div.dedication {
+  font-style: italic;
+  color: var(--pico-muted-color);
+  padding: var(--pico-spacing) 0;
+}
+
+div.navheader {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--pico-nav-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  padding: 0.75rem var(--pico-spacing);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+div.navheader > h4,
+div.navheader > h3,
+div.navheader > ul,
+div.navfooter > ul {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  div.navheader > h4,
+  div.navheader > h3,
+  div.navheader > ul,
+  div.navfooter > ul {
+    max-width: 510px;
+  }
+}
+
+@media (min-width: 768px) {
+  div.navheader > h4,
+  div.navheader > h3,
+  div.navheader > ul,
+  div.navfooter > ul {
+    max-width: 700px;
+  }
+}
+
+@media (min-width: 1024px) {
+  div.navheader > h4,
+  div.navheader > h3,
+  div.navheader > ul,
+  div.navfooter > ul {
+    max-width: 950px;
+  }
+}
+
+@media (min-width: 1280px) {
+  div.navheader > h4,
+  div.navheader > h3,
+  div.navheader > ul,
+  div.navfooter > ul {
+    max-width: 1150px;
+  }
+}
+
+div.navheader h4 {
+  order: 1;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--pico-muted-color);
+  margin: 0 auto 0.25rem auto;
+  text-align: center;
+}
+
+div.navheader h3 {
+  order: 2;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--pico-heading-color);
+  margin: 0 auto 0.5rem auto;
+  text-align: center;
+}
+
+div.navheader ul {
+  order: 3;
+  display: flex;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  width: 100%;
+}
+
+div.navfooter ul {
+  display: flex;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  width: 100%;
+}
+
+div.navheader ul li,
+div.navfooter ul li {
+  display: flex;
+  flex-direction: column;
+}
+
+div.navheader ul li.prev,
+div.navfooter ul li.prev {
+  order: 1;
+  flex: 1 1 0%;
+  align-items: flex-start;
+  text-align: left;
+}
+
+div.navheader ul li.up,
+div.navfooter ul li.up {
+  order: 2;
+  flex: 0 0 auto;
+  align-items: center;
+  text-align: center;
+  margin: 0 0.25rem;
+}
+
+div.navheader ul li.home,
+div.navfooter ul li.home {
+  order: 3;
+  flex: 0 0 auto;
+  align-items: center;
+  text-align: center;
+  margin: 0 0.25rem;
+}
+
+div.navheader ul li.next,
+div.navfooter ul li.next {
+  order: 4;
+  flex: 1 1 0%;
+  align-items: flex-end;
+  text-align: right;
+  margin-left: auto;
+}
+
+div.navheader ul li.prev:not(:has(a)),
+div.navfooter ul li.prev:not(:has(a)),
+div.navheader ul li.next:not(:has(a)),
+div.navfooter ul li.next:not(:has(a)) {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+div.navheader ul li.up:not(:has(a)),
+div.navfooter ul li.up:not(:has(a)),
+div.navheader ul li.home:not(:has(a)),
+div.navfooter ul li.home:not(:has(a)) {
+  display: none;
+}
+
+div.navheader ul li a,
+div.navfooter ul li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.85rem;
+  border: var(--pico-border-width) solid var(--pico-secondary-border);
+  border-radius: var(--pico-border-radius);
+  outline: none;
+  background-color: var(--pico-card-background-color);
+  color: var(--pico-color);
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: var(--pico-line-height);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--pico-transition), border-color var(--pico-transition), color var(--pico-transition), box-shadow var(--pico-transition);
+}
+
+div.navheader ul li a:hover,
+div.navfooter ul li a:hover,
+div.navheader ul li a:active,
+div.navfooter ul li a:active {
+  background-color: var(--pico-primary-background);
+  border-color: var(--pico-primary-border);
+  color: var(--pico-primary-inverse);
+  text-decoration: none;
+}
+
+div.navheader ul li a:focus,
+div.navfooter ul li a:focus {
+  background-color: var(--pico-primary-background);
+  border-color: var(--pico-primary-border);
+  color: var(--pico-primary-inverse);
+  box-shadow: 0 0 0 var(--pico-outline-width) var(--pico-primary-focus);
+}
+
+div.navheader ul li.prev a::before,
+div.navfooter ul li.prev a::before {
+  content: "< ";
+  margin-right: 0.25rem;
+}
+
+div.navheader ul li.next a::after,
+div.navfooter ul li.next a::after {
+  content: " >";
+  margin-left: 0.25rem;
+}
+
+div.navheader ul li p,
+div.navfooter ul li p {
+  margin: 0.4rem 0 0 0;
+  padding: 0;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--pico-muted-color);
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+div.navfooter {
+  width: 100%;
+  margin-top: auto;
+  border-top: 1px solid var(--pico-muted-border-color);
+  background-color: var(--pico-card-background-color);
+  padding: 1.5rem var(--pico-spacing);
+}
+
+div.toc {
+  margin: 2rem 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+div.toc > h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--pico-muted-border-color);
+  color: var(--pico-heading-color);
+}
+
+div.toc ul {
+  list-style: none;
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+div.toc > ul {
+  padding-left: 0;
+}
+
+div.toc li {
+  margin: 0.4rem 0;
+}
+
+div.toc li.part {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  border-top: 1px solid var(--pico-muted-border-color);
+  padding-top: 1.25rem;
+}
+
+div.toc li.part:first-child {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+div.toc li.part > h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--pico-primary);
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+div.toc li.chapter > h4,
+div.toc li.preface > h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--pico-heading-color);
+  margin-top: 0.85rem;
+  margin-bottom: 0.35rem;
+}
+
+div.toc li.sect1 {
+  font-size: 0.95rem;
+}
+
+div.toc a {
+  color: var(--pico-primary);
+  text-decoration: none;
+  padding: 0.15rem 0.25rem;
+  border-radius: var(--pico-border-radius);
+  transition: color var(--pico-transition), background-color var(--pico-transition);
+}
+
+div.toc a:hover {
+  color: var(--pico-primary-hover);
+  text-decoration: underline;
+}
+
+div.index {
+  background-color: var(--pico-card-background-color);
+  border: 1px solid var(--pico-card-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: var(--pico-spacing);
+  margin: var(--pico-spacing) 0;
+}
+
+div.index ul {
+  list-style: none;
+  padding-left: var(--pico-spacing);
+  margin: calc(var(--pico-spacing) * 0.25) 0;
+}
+
+.dummy {
+  display: block;
+  font-weight: 700;
+  margin: calc(var(--pico-spacing) * 0.5) 0 calc(var(--pico-spacing) * 0.2) 0;
+}
+
+span.blue {
+  color: var(--pico-primary);
+}
+
+tt, code, kbd, pre, .command {
+  font-family: var(--pico-font-family-monospace);
+  font-size: 0.875em;
+}
+
+code, tt, kbd:not(.command) {
+  background-color: var(--pico-code-background-color);
+  color: var(--pico-code-color);
+  padding: 0.15em 0.4em;
+  border-radius: calc(var(--pico-border-radius) * 0.75);
+  border: 1px solid var(--pico-code-border-color);
+}
+
+kbd.command, .command {
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+pre {
+  background-color: var(--pico-code-background-color);
+  color: var(--pico-code-color);
+  border: 1px solid var(--pico-code-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  line-height: 1.5;
+  font-weight: 500;
+  overflow-x: auto;
+}
+
+pre.userinput {
+  border-left: 4px solid var(--pico-primary);
+}
+
+pre.root {
+  border-left: 4px solid #a855f7;
+}
+
+pre.screen {
+  background-color: var(--pico-screen-bg);
+  color: var(--pico-screen-color);
+  border-color: var(--pico-screen-bg);
+}
+
+.literal, .prompt {
+  font-weight: 400;
+}
+
+.systemitem {
+  font-style: italic;
+}
+
+code.computeroutput {
+  color: var(--pico-primary);
+}
+
+div.admon {
+  border-radius: var(--pico-border-radius);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border: 1px solid var(--pico-card-border-color);
+  border-left-width: 4px;
+  background-color: var(--pico-card-background-color);
+}
+
+div.admon h3 {
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+div.admon p:last-child {
+  margin-bottom: 0;
+}
+
+div.note {
+  background-color: var(--pico-admon-note-bg);
+  border-left-color: var(--pico-admon-note-border);
+}
+
+div.note h3 {
+  color: var(--pico-admon-note-text);
+}
+
+div.tip {
+  background-color: var(--pico-admon-tip-bg);
+  border-left-color: var(--pico-admon-tip-border);
+}
+
+div.tip h3 {
+  color: var(--pico-admon-tip-text);
+}
+
+div.important {
+  background-color: var(--pico-admon-important-bg);
+  border-left-color: var(--pico-admon-important-border);
+}
+
+div.important h3 {
+  color: var(--pico-admon-important-text);
+}
+
+div.warning {
+  background-color: var(--pico-admon-warning-bg);
+  border-left-color: var(--pico-admon-warning-border);
+}
+
+div.warning h3 {
+  color: var(--pico-admon-warning-text);
+}
+
+div.caution {
+  background-color: var(--pico-admon-caution-bg);
+  border-left-color: var(--pico-admon-caution-border);
+}
+
+div.caution h3 {
+  color: var(--pico-admon-caution-text);
+}
+
+.table table,
+.informaltable,
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+table th, table td,
+.table table th, .table table td {
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  text-align: left;
+}
+
+table th, .table table th {
+  font-weight: 600;
+  color: var(--pico-heading-color);
+  background-color: var(--pico-card-background-color);
+}
+
+table tr:hover td {
+  background-color: var(--pico-card-background-color);
+}
+
+.table p.title {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: calc(var(--pico-spacing) * 0.5);
+}
+
+.variablelist {
+  margin: 1.5rem 0;
+}
+
+.variablelist p.title {
+  font-weight: 700;
+  color: var(--pico-heading-color);
+  margin-bottom: 0.5rem;
+}
+
+.variablelist table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.variablelist td {
+  vertical-align: top;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+}
+
+.variablelist td:first-child {
+  width: 30%;
+  font-weight: 600;
+}
+
+.revhistory {
+  margin: var(--pico-spacing) 0;
+}
+
+.revhistory th {
+  text-align: left;
+}
+
+dl {
+  margin: 1.5rem 0;
+}
+
+dt {
+  font-weight: 700;
+  color: var(--pico-heading-color);
+  margin-top: 0.75rem;
+}
+
+dd {
+  margin-left: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+dd p {
+  margin: 0.25rem 0;
+}
+
+.segmentedlist {
+  background-color: var(--pico-card-background-color);
+  border: 1px solid var(--pico-card-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.package .seg,
+.content .seg,
+.appendix .seg {
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  align-items: baseline;
+}
+
+.seg:last-child {
+  border-bottom: none;
+}
+
+.segtitle {
+  font-weight: 700;
+  color: var(--pico-heading-color);
+}
+
+.segbody {
+  margin: 0;
+}
+
+ul, ol {
+  padding-left: 1.5rem;
+  margin: 0.75rem 0;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+ul.compact,
+ol.compact {
+  list-style: disc;
+}
+
+ul.compact li,
+ol.compact li {
+  margin: 0;
+  padding: 0;
+}
+
+ul.compact li p,
+ol.compact li p {
+  margin: 0.2rem 0;
+}
+
+.item {
+  float: left;
+  margin-right: var(--pico-spacing);
+}
+
+.secitem {
+  font-weight: normal;
+  float: left;
+  margin-right: var(--pico-spacing);
+}
+
+.indexref {
+  display: block;
+}
+
+.item + .indexref {
+  margin-left: 16rem;
+}
+
+.secitem + .indexref {
+  margin-left: 15rem;
+}
+
+p.usernotes,
+p.updated {
+  font-size: 0.85rem;
+  color: var(--pico-muted-color);
+  font-style: italic;
+}
+
+.underlined {
+  text-decoration: underline;
+}
+
+.feature-ssp {
+  color: var(--pico-feature-ssp);
+  font-weight: 600;
+}
+
+.feature-aslr {
+  color: var(--pico-feature-aslr);
+  font-weight: 600;
+}
+
+.feature-pax {
+  color: var(--pico-feature-pax);
+  font-weight: 600;
+}
+
+.feature-hardened_tmp {
+  color: var(--pico-feature-hardened-tmp);
+  font-weight: 600;
+}
+
+.feature-warnings {
+  color: var(--pico-feature-warnings);
+  font-weight: 600;
+}
+
+.feature-misc {
+  color: var(--pico-feature-misc);
+  font-weight: 600;
+}
+
+.feature-blowfish {
+  color: var(--pico-feature-blowfish);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .package .seg,
+  .content .seg,
+  .appendix .seg {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .item + .indexref,
+  .secitem + .indexref {
+    margin-left: 0;
+  }
+
+  div.navheader ul,
+  div.navfooter ul {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
